@@ -13,8 +13,8 @@ workflows:
         APP_STORE_CONNECT_KEY: frame_build
         APP_STORE_APPLE_ID: 6784682019
         BUNDLE_ID: "com.framestfit.FrameFit"
-        XCODE_PROJECT: "FrameBuild.xcodeproj"
-        XCODE_SCHEME: "FrameBuild"
+        XCODE_PROJECT: "FrameFit.xcodeproj"
+        XCODE_SCHEME: "FrameFit"
     scripts:
       - name: Clean and Resolve SPM Dependencies
         script: |
